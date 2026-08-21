@@ -167,3 +167,4 @@ function calc_damage(data) {
     console.log("total damage is " + damage);
     return damage;
 }
+
